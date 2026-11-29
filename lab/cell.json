@@ -234,12 +234,12 @@
     "research"
    ],
    "commits": [
-    2,
     3,
-    6,
-    25,
-    0,
-    6,
+    3,
+    9,
+    21,
+    1,
+    5,
     0,
     0,
     0,
@@ -278,22 +278,5 @@
    "focus": null
   }
  ],
- "log": [
-  {
-   "date": "2026-08-30",
-   "project": "hardener",
-   "name": "HARDENER",
-   "kind": "release",
-   "text": "v1.2: Hardener v1.2 - rollback fidelity fix",
-   "url": "https://github.com/ernw/hardener/releases/tag/v1.2"
-  },
-  {
-   "date": "2026-08-30",
-   "project": "hardener",
-   "name": "HARDENER",
-   "kind": "release",
-   "text": "v1.1: Hardener v1.1",
-   "url": "https://github.com/ernw/hardener/releases/tag/v1.1"
-  }
- ]
+ "log": []
 }
