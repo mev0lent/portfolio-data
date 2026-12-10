@@ -4,7 +4,7 @@
    "slug": "hardener",
    "name": "HARDENER",
    "tagline": "A cross-platform security auditing and hardening tool. Load a ruleset, run an audit, apply fixes, and roll back if needed, all from a single binary with no external dependencies.",
-   "status": "active",
+   "status": "paused",
    "focus": 1,
    "lines": [
     "pentest",
@@ -17,8 +17,8 @@
    ],
    "commits": [
     0,
-    0,
     3,
+    0,
     1,
     0,
     0,
@@ -39,13 +39,13 @@
    "slug": "hardening",
    "name": "Hardening Guides",
    "tagline": "ERNW's hardening guides. I maintain this fork.",
-   "status": "active",
+   "status": "paused",
    "lines": [
     "pentest"
    ],
    "langs": [],
    "commits": [
-    1,
+    0,
     0,
     0,
     0,
@@ -80,8 +80,8 @@
     0,
     0,
     0,
-    3,
-    2,
+    5,
+    0,
     0,
     0,
     3,
@@ -260,7 +260,7 @@
     "data"
    ],
    "commits": [
-    6,
+    3,
     0,
     0,
     0,
