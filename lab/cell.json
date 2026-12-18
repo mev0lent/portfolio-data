@@ -4,7 +4,7 @@
    "slug": "hardener",
    "name": "HARDENER",
    "tagline": "A cross-platform security auditing and hardening tool. Load a ruleset, run an audit, apply fixes, and roll back if needed, all from a single binary with no external dependencies.",
-   "status": "paused",
+   "status": "active",
    "focus": 1,
    "lines": [
     "pentest",
@@ -29,7 +29,7 @@
     0,
     0
    ],
-   "push": "2026-11-10",
+   "push": "2026-12-17",
    "posts": [],
    "url": "https://github.com/ernw/hardener",
    "visibility": "public",
@@ -234,7 +234,7 @@
     "research"
    ],
    "commits": [
-    30,
+    27,
     0,
     6,
     0,
