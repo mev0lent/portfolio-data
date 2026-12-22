@@ -17,7 +17,6 @@
    ],
    "commits": [
     3,
-    0,
     1,
     0,
     0,
@@ -27,9 +26,10 @@
     0,
     0,
     0,
-    0
+    4,
+    13
    ],
-   "push": "2026-12-17",
+   "push": "2026-12-21",
    "posts": [],
    "url": "https://github.com/ernw/hardener",
    "visibility": "public",
@@ -39,13 +39,13 @@
    "slug": "hardening",
    "name": "Hardening Guides",
    "tagline": "ERNW's hardening guides. I maintain this fork.",
-   "status": "paused",
+   "status": "active",
    "lines": [
     "pentest"
    ],
    "langs": [],
    "commits": [
-    0,
+    2,
     0,
     0,
     0,
@@ -58,7 +58,7 @@
     0,
     0
    ],
-   "push": "2026-11-10",
+   "push": "2026-12-21",
    "posts": [],
    "url": "https://github.com/mev0lent/hardening",
    "visibility": "public",
@@ -235,8 +235,8 @@
    ],
    "commits": [
     0,
-    3,
-    3,
+    6,
+    0,
     0,
     0,
     0,
@@ -278,5 +278,14 @@
    "focus": null
   }
  ],
- "log": []
+ "log": [
+  {
+   "date": "2026-12-21",
+   "project": "hardener",
+   "name": "HARDENER",
+   "kind": "release",
+   "text": "v1.3: Hardener v1.3",
+   "url": "https://github.com/ernw/hardener/releases/tag/v1.3"
+  }
+ ]
 }
